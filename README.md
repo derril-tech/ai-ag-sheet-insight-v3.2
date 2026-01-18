@@ -1,8 +1,6 @@
 # 📊 AutoGen SheetInsight
 **Powered by AutoGen + OpenAI**
 
-🌐 **[View Live Application](https://ai-ag-sheet-insight.vercel.app)**
-
 > **Transform raw Google Sheets data into actionable intelligence. Connect your metrics, funnels, or revenue data and get AI-powered insights, trend analysis, and experiment recommendations—in seconds.** ⚡
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -253,8 +251,6 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-
-[Live Demo](https://ai-ag-sheet-insight.vercel.app) 
 
 Made with ❤️ and ☕ by [Derril Filemon](https://github.com/derril-tech)
 
